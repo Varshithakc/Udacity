@@ -1,0 +1,4 @@
+--patch-module
+catpoint.service=_
+--add-reads
+catpoint.service=ALL-UNNAMED
